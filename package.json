@@ -1,0 +1,28 @@
+{
+  "name": "rct",
+  "version": "1.0.0",
+  "description": "this is a live course",
+  "license": "ISC",
+  "author": "hardika pareek",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "server": "node server/index.js",
+    "dev": "concurrently \"npm:start\" \"npm:server\"",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "babel-plugin-transform-remove-console": "^6.9.4",
+    "concurrently": "^8.2.2",
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dom": "^0.0.3",
+    "express": "^4.19.2",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.7"
+  }
+}
